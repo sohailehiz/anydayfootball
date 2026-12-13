@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-12-02",
+    "yr": "2026",
+    "wd": "Wed",
+    "grp": "m",
+    "loc": "Apollo",
+    "time": "8-10pm",
+    "p": [
+      {
+        "n": "Ichha"
+      },
+      {
+        "n": "Shubhankar"
+      },
+      {
+        "n": "Kushal",
+        "gs": 3,
+        "as": 1
+      },
+      {
+        "n": "Rahul"
+      },
+      {
+        "n": "Irfan"
+      },
+      {
+        "n": "Pranney"
+      },
+      {
+        "n": "Asad"
+      },
+      {
+        "n": "Dinesh"
+      },
+      {
+        "n": "Ahmad"
+      },
+      {
+        "n": "Sreyanth"
+      },
+      {
+        "n": "Anish"
+      },
+      {
+        "n": "Rohas"
+      },
+      {
+        "n": "Sourabh"
+      },
+      {
+        "n": "Vineet"
+      },
+      {
+        "n": "Rohit"
+      },
+      {
+        "n": "Kaushik"
+      }
+    ],
+    "d": [],
+    "total": 6370,
+    "perHead": 399
+  }
+]
