@@ -482,7 +482,11 @@ function renderAnalytics(){
       <div class="stat"><div class="n">₹${totalSpent}</div><div class="l">Total spent</div></div>
       ${[...byYear.keys()].sort().map(y=>`<div class="stat"><div class="n">₹${byYear.get(y)}</div><div class="l">${esc(y)}</div></div>`).join('')}
     </div>
-
+    ${state.year==='2026' ? `
+    <h3 style="margin:22px 2px 10px;font-size:14px;color:var(--dim);text-transform:uppercase;letter-spacing:0.5px;">Wrapped 2026</h3>
+    <iframe src="anyday-wrapped-2026.html" title="Anyday Football Wrapped 2026" allow="web-share; fullscreen" loading="lazy" style="display:block;width:100%;max-width:360px;aspect-ratio:9/16;border:0;border-radius:16px;margin:0 auto;background:#0b1626;"></iframe>
+    <div class="form-hint" style="margin-top:8px;text-align:center;"><a href="anyday-wrapped-2026.html" target="_blank" rel="noopener" style="color:var(--gold);">Open full screen</a> · tap a slide to move on, then use Share slide to post it to Instagram.</div>
+    ` : ''}
     <h3 style="margin:22px 2px 10px;font-size:14px;color:var(--dim);text-transform:uppercase;letter-spacing:0.5px;">Months with most games</h3>
     <div class="player-table">${monthArr.length ? monthArr.map(([key,c])=>{
       const [y,mo] = key.split('-');
